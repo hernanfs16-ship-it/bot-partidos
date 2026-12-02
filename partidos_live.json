@@ -1,146 +1,42 @@
 [
   {
-    "id": "4800721",
-    "time": "16:00",
-    "startTime": "2026-11-29T19:00:00+00:00",
+    "id": "4800712",
+    "time": "21:30",
+    "startTime": "2026-12-03T00:30:00+00:00",
     "status": "upcoming",
     "homeTeam": {
-      "name": "Vitória",
-      "logo": "https://cdn.sportmonks.com/images/soccer/teams/16/3440.png"
+      "name": "Remo",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/30/11550.png"
     },
     "awayTeam": {
-      "name": "Santos",
-      "logo": "https://cdn.sportmonks.com/images/soccer/teams/4/3684.png"
-    },
-    "league": {
-      "id": "14",
-      "name": "Brasileirao",
-      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/8/648.png",
-      "href": "/torneos/648"
-    },
-    "goalscorers": [],
-    "redCards": {
-      "home": 0,
-      "away": 0
-    },
-    "tvBroadcasters": null
-  },
-  {
-    "id": "4800722",
-    "time": "16:00",
-    "startTime": "2026-11-29T19:00:00+00:00",
-    "status": "upcoming",
-    "homeTeam": {
-      "name": "Coritiba",
-      "logo": "https://cdn.sportmonks.com/images/soccer/teams/13/6285.png"
-    },
-    "awayTeam": {
-      "name": "Flamengo",
-      "logo": "https://cdn.sportmonks.com/images/soccer/teams/0/1024.png"
-    },
-    "league": {
-      "id": "14",
-      "name": "Brasileirao",
-      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/8/648.png",
-      "href": "/torneos/648"
-    },
-    "goalscorers": [],
-    "redCards": {
-      "home": 0,
-      "away": 0
-    },
-    "tvBroadcasters": null
-  },
-  {
-    "id": "4800723",
-    "time": "18:30",
-    "startTime": "2026-11-29T21:30:00+00:00",
-    "status": "upcoming",
-    "homeTeam": {
-      "name": "Internacional",
-      "logo": "https://cdn.sportmonks.com/images/soccer/teams/8/2696.png"
-    },
-    "awayTeam": {
-      "name": "Bragantino",
-      "logo": "https://cdn.sportmonks.com/images/soccer/teams/0/7808.png"
-    },
-    "league": {
-      "id": "14",
-      "name": "Brasileirao",
-      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/8/648.png",
-      "href": "/torneos/648"
-    },
-    "goalscorers": [],
-    "redCards": {
-      "home": 0,
-      "away": 0
-    },
-    "tvBroadcasters": null
-  },
-  {
-    "id": "4800724",
-    "time": "19:30",
-    "startTime": "2026-11-29T22:30:00+00:00",
-    "status": "upcoming",
-    "homeTeam": {
-      "name": "Atlético Mineiro",
-      "logo": "https://cdn.sportmonks.com/images/soccer/teams/3/3427.png"
-    },
-    "awayTeam": {
-      "name": "Vasco da Gama",
-      "logo": "https://cdn.sportmonks.com/images/soccer/teams/24/696.png"
-    },
-    "league": {
-      "id": "14",
-      "name": "Brasileirao",
-      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/8/648.png",
-      "href": "/torneos/648"
-    },
-    "goalscorers": [],
-    "redCards": {
-      "home": 0,
-      "away": 0
-    },
-    "tvBroadcasters": null
-  },
-  {
-    "id": "4800725",
-    "time": "18:30",
-    "startTime": "2026-11-29T21:30:00+00:00",
-    "status": "upcoming",
-    "homeTeam": {
-      "name": "Mirassol",
-      "logo": "https://cdn.sportmonks.com/images/soccer/teams/22/11126.png"
-    },
-    "awayTeam": {
-      "name": "Athletico PR",
-      "logo": "https://cdn.sportmonks.com/images/soccer/teams/8/3432.png"
-    },
-    "league": {
-      "id": "14",
-      "name": "Brasileirao",
-      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/8/648.png",
-      "href": "/torneos/648"
-    },
-    "goalscorers": [],
-    "redCards": {
-      "home": 0,
-      "away": 0
-    },
-    "tvBroadcasters": null
-  },
-  {
-    "id": "4800726",
-    "time": "18:30",
-    "startTime": "2026-11-29T21:30:00+00:00",
-    "status": "upcoming",
-    "homeTeam": {
       "name": "Corinthians",
       "logo": "https://cdn.sportmonks.com/images/soccer/teams/15/303.png"
     },
+    "league": {
+      "id": "14",
+      "name": "Brasileirao",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/8/648.png",
+      "href": "/torneos/648"
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "4800713",
+    "time": "21:30",
+    "startTime": "2026-12-03T00:30:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "Bahia",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/20/692.png"
+    },
     "awayTeam": {
-      "name": "Grêmio",
-      "logo": "https://cdn.sportmonks.com/images/soccer/teams/13/2925.png"
+      "name": "Atlético Mineiro",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/3/3427.png"
     },
     "league": {
       "id": "14",
@@ -156,23 +52,439 @@
     "tvBroadcasters": null
   },
   {
-    "id": "17593562",
-    "time": "16:45",
-    "startTime": "2026-11-29T19:45:00+00:00",
+    "id": "4800714",
+    "time": "21:30",
+    "startTime": "2026-12-03T00:30:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "Athletico PR",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/8/3432.png"
+    },
+    "awayTeam": {
+      "name": "São Paulo",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/8/3496.png"
+    },
+    "league": {
+      "id": "14",
+      "name": "Brasileirao",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/8/648.png",
+      "href": "/torneos/648"
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "4800715",
+    "time": "21:30",
+    "startTime": "2026-12-03T00:30:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "Grêmio",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/13/2925.png"
+    },
+    "awayTeam": {
+      "name": "Mirassol",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/22/11126.png"
+    },
+    "league": {
+      "id": "14",
+      "name": "Brasileirao",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/8/648.png",
+      "href": "/torneos/648"
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "4800716",
+    "time": "21:30",
+    "startTime": "2026-12-03T00:30:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "Cruzeiro",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/11/3371.png"
+    },
+    "awayTeam": {
+      "name": "Internacional",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/8/2696.png"
+    },
+    "league": {
+      "id": "14",
+      "name": "Brasileirao",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/8/648.png",
+      "href": "/torneos/648"
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "4800717",
+    "time": "21:30",
+    "startTime": "2026-12-03T00:30:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "Bragantino",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/0/7808.png"
+    },
+    "awayTeam": {
+      "name": "Fluminense",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/7/1095.png"
+    },
+    "league": {
+      "id": "14",
+      "name": "Brasileirao",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/8/648.png",
+      "href": "/torneos/648"
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "4800718",
+    "time": "21:30",
+    "startTime": "2026-12-03T00:30:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "Palmeiras",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/30/3422.png"
+    },
+    "awayTeam": {
+      "name": "Coritiba",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/13/6285.png"
+    },
+    "league": {
+      "id": "14",
+      "name": "Brasileirao",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/8/648.png",
+      "href": "/torneos/648"
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "4800719",
+    "time": "21:30",
+    "startTime": "2026-12-03T00:30:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "Santos",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/4/3684.png"
+    },
+    "awayTeam": {
+      "name": "Botafogo",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/16/2864.png"
+    },
+    "league": {
+      "id": "14",
+      "name": "Brasileirao",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/8/648.png",
+      "href": "/torneos/648"
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "4800720",
+    "time": "21:30",
+    "startTime": "2026-12-03T00:30:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "Vasco da Gama",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/24/696.png"
+    },
+    "awayTeam": {
+      "name": "Vitória",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/16/3440.png"
+    },
+    "league": {
+      "id": "14",
+      "name": "Brasileirao",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/8/648.png",
+      "href": "/torneos/648"
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "4807653",
+    "time": "21:30",
+    "startTime": "2026-12-03T00:30:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "Flamengo",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/0/1024.png"
+    },
+    "awayTeam": {
+      "name": "Chapecoense",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/6/710.png"
+    },
+    "league": {
+      "id": "14",
+      "name": "Brasileirao",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/8/648.png",
+      "href": "/torneos/648"
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "18065957",
+    "time": "17:15",
+    "startTime": "2026-12-02T20:15:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "Newcastle United",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/20/20.png"
+    },
+    "awayTeam": {
+      "name": "Manchester United",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/14/14.png"
+    },
+    "league": {
+      "id": "3",
+      "name": "Premier League",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/8/8.png",
+      "href": "/torneos/8"
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "18065958",
+    "time": "16:30",
+    "startTime": "2026-12-02T19:30:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "Manchester City",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/9/9.png"
+    },
+    "awayTeam": {
+      "name": "Leeds United",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/7/71.png"
+    },
+    "league": {
+      "id": "3",
+      "name": "Premier League",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/8/8.png",
+      "href": "/torneos/8"
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "18065959",
+    "time": "16:30",
+    "startTime": "2026-12-02T19:30:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "Liverpool",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/8/8.png"
+    },
+    "awayTeam": {
+      "name": "Sunderland",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/3/3.png"
+    },
+    "league": {
+      "id": "3",
+      "name": "Premier League",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/8/8.png",
+      "href": "/torneos/8"
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "18065960",
+    "time": "16:30",
+    "startTime": "2026-12-02T19:30:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "Hull City",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/22/22.png"
+    },
+    "awayTeam": {
+      "name": "Nottingham Forest",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/31/63.png"
+    },
+    "league": {
+      "id": "3",
+      "name": "Premier League",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/8/8.png",
+      "href": "/torneos/8"
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "18065962",
+    "time": "16:30",
+    "startTime": "2026-12-02T19:30:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "Chelsea",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/18/18.png"
+    },
+    "awayTeam": {
+      "name": "Crystal Palace",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/19/51.png"
+    },
+    "league": {
+      "id": "3",
+      "name": "Premier League",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/8/8.png",
+      "href": "/torneos/8"
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "18065963",
+    "time": "17:15",
+    "startTime": "2026-12-02T20:15:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "Brentford",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/12/236.png"
+    },
+    "awayTeam": {
+      "name": "Arsenal",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/19/19.png"
+    },
+    "league": {
+      "id": "3",
+      "name": "Premier League",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/8/8.png",
+      "href": "/torneos/8"
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "18065964",
+    "time": "17:15",
+    "startTime": "2026-12-02T20:15:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "Aston Villa",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/15/15.png"
+    },
+    "awayTeam": {
+      "name": "Everton",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/13/13.png"
+    },
+    "league": {
+      "id": "3",
+      "name": "Premier League",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/8/8.png",
+      "href": "/torneos/8"
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "18065965",
+    "time": "17:15",
+    "startTime": "2026-12-02T20:15:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "AFC Bournemouth",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/20/52.png"
+    },
+    "awayTeam": {
+      "name": "Brighton & Hove Albion",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/14/78.png"
+    },
+    "league": {
+      "id": "3",
+      "name": "Premier League",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/8/8.png",
+      "href": "/torneos/8"
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "18389923",
+    "time": "17:00",
+    "startTime": "2026-12-02T20:00:00+00:00",
     "status": "upcoming",
     "homeTeam": {
       "name": "Como",
       "logo": "https://cdn.sportmonks.com/images/soccer/teams/12/268.png"
     },
     "awayTeam": {
-      "name": "Juventus",
-      "logo": "https://cdn.sportmonks.com/images/soccer/teams/17/625.png"
+      "name": "Cremonese",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/2/10722.png"
     },
     "league": {
-      "id": "7",
-      "name": "Serie A",
-      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/0/384.png",
-      "href": "/torneos/384"
+      "id": "8",
+      "name": "Coppa Italia",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/6/390.png",
+      "href": "/torneos/390"
     },
     "goalscorers": [],
     "redCards": {
@@ -182,43 +494,17 @@
     "tvBroadcasters": null
   },
   {
-    "id": "18013542",
-    "time": "16:45",
-    "startTime": "2026-11-29T19:45:00+00:00",
-    "status": "upcoming",
-    "homeTeam": {
-      "name": "Olympique Lyonnais",
-      "logo": "https://cdn.sportmonks.com/images/soccer/teams/15/79.png"
-    },
-    "awayTeam": {
-      "name": "Monaco",
-      "logo": "https://cdn.sportmonks.com/images/soccer/teams/5/6789.png"
-    },
-    "league": {
-      "id": "6",
-      "name": "Ligue 1",
-      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/13/301.png",
-      "href": "/torneos/301"
-    },
-    "goalscorers": [],
-    "redCards": {
-      "home": 0,
-      "away": 0
-    },
-    "tvBroadcasters": null
-  },
-  {
-    "id": "18610015",
-    "time": "17:00",
-    "startTime": "2026-11-29T20:00:00+00:00",
+    "id": "18609925",
+    "time": "15:00",
+    "startTime": "2026-12-02T18:00:00+00:00",
     "status": "upcoming",
     "homeTeam": {
       "name": "Real Sociedad",
       "logo": "https://cdn.sportmonks.com/images/soccer/teams/18/594.png"
     },
     "awayTeam": {
-      "name": "Sevilla",
-      "logo": "https://cdn.sportmonks.com/images/soccer/teams/4/676.png"
+      "name": "Real Madrid",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/12/3468.png"
     },
     "league": {
       "id": "9",
@@ -234,21 +520,17 @@
     "tvBroadcasters": null
   },
   {
-    "id": "18610022",
-    "time": "67'",
-    "startTime": "2026-11-29T17:30:00+00:00",
-    "status": "live",
+    "id": "18609927",
+    "time": "17:30",
+    "startTime": "2026-12-02T20:30:00+00:00",
+    "status": "upcoming",
     "homeTeam": {
-      "name": "Celta de Vigo",
-      "logo": "https://cdn.sportmonks.com/images/soccer/teams/4/36.png"
+      "name": "FC Barcelona",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/19/83.png"
     },
     "awayTeam": {
-      "name": "Villarreal",
-      "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/3477.png"
-    },
-    "score": {
-      "home": 1,
-      "away": 2
+      "name": "Atlético de Madrid",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/12/7980.png"
     },
     "league": {
       "id": "9",
@@ -256,92 +538,6 @@
       "icon": "https://cdn.sportmonks.com/images/soccer/leagues/20/564.png",
       "href": "/torneos/564"
     },
-    "goalscorers": [
-      {
-        "name": "Georges Mikautadze",
-        "team": "away",
-        "minute": 3,
-        "isPenalty": true,
-        "isOwnGoal": false
-      },
-      {
-        "name": "Ferran Jutglà",
-        "team": "home",
-        "minute": 30,
-        "isPenalty": false,
-        "isOwnGoal": false
-      },
-      {
-        "name": "Georges Mikautadze",
-        "team": "away",
-        "minute": 54,
-        "isPenalty": false,
-        "isOwnGoal": false
-      }
-    ],
-    "redCards": {
-      "home": 0,
-      "away": 0
-    },
-    "tvBroadcasters": null
-  },
-  {
-    "id": "18910030",
-    "time": "28'",
-    "startTime": "2026-11-29T18:30:00+00:00",
-    "status": "live",
-    "homeTeam": {
-      "name": "Borussia Dortmund",
-      "logo": "https://cdn.sportmonks.com/images/soccer/teams/4/68.png"
-    },
-    "awayTeam": {
-      "name": "Bayer 04 Leverkusen",
-      "logo": "https://cdn.sportmonks.com/images/soccer/teams/25/3321.png"
-    },
-    "score": {
-      "home": 1,
-      "away": 0
-    },
-    "league": {
-      "id": "5",
-      "name": "Bundesliga",
-      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/18/82.png",
-      "href": "/torneos/82"
-    },
-    "goalscorers": [
-      {
-        "name": "Felix Nmecha",
-        "team": "home",
-        "minute": 8,
-        "isPenalty": false,
-        "isOwnGoal": false
-      }
-    ],
-    "redCards": {
-      "home": 0,
-      "away": 0
-    },
-    "tvBroadcasters": null
-  },
-  {
-    "id": "29671835",
-    "time": "17:00",
-    "startTime": "2026-11-29T20:00:00+00:00",
-    "status": "upcoming",
-    "homeTeam": {
-      "name": "Rosario Central",
-      "logo": "https://cdn.sportmonks.com/images/soccer/teams/5/3365.png?v=2025-10-15-1"
-    },
-    "awayTeam": {
-      "name": "Barracas Central",
-      "logo": "https://cdn.sportmonks.com/images/soccer/teams/4/8228.png"
-    },
-    "league": {
-      "id": "11",
-      "name": "Liga Profesional de Fútbol",
-      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/28/636.png?v=19022026",
-      "href": "/torneos/636"
-    },
     "goalscorers": [],
     "redCards": {
       "home": 0,
@@ -350,75 +546,465 @@
     "tvBroadcasters": null
   },
   {
-    "id": "29882758",
-    "time": "17:00",
-    "startTime": "2026-11-29T20:00:00+00:00",
-    "status": "upcoming",
-    "homeTeam": {
-      "name": "Deportivo Armenio",
-      "logo": "https://cdn.sportmonks.com/images/soccer/teams/18/12978.png?v=2025-09-22-4"
-    },
-    "awayTeam": {
-      "name": "Arsenal de Sarandí",
-      "logo": "https://cdn.sportmonks.com/images/soccer/teams/31/5855.png"
-    },
-    "league": {
-      "id": "19",
-      "name": "Primera B Metropolitana",
-      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/18/1330.png?v=12082025",
-      "href": "/torneos/1330"
-    },
-    "goalscorers": [],
-    "redCards": {
-      "home": 0,
-      "away": 0
-    },
-    "tvBroadcasters": null
-  },
-  {
-    "id": "29882759",
-    "time": "17:00",
-    "startTime": "2026-11-29T20:00:00+00:00",
-    "status": "upcoming",
-    "homeTeam": {
-      "name": "Deportivo Camioneros",
-      "logo": "https://cdn.sportmonks.com/images/soccer/teams/24/58200.png"
-    },
-    "awayTeam": {
-      "name": "Talleres Remedios de Escalada",
-      "logo": "https://cdn.sportmonks.com/images/soccer/teams/11/4075.png"
-    },
-    "league": {
-      "id": "19",
-      "name": "Primera B Metropolitana",
-      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/18/1330.png?v=12082025",
-      "href": "/torneos/1330"
-    },
-    "goalscorers": [],
-    "redCards": {
-      "home": 0,
-      "away": 0
-    },
-    "tvBroadcasters": null
-  },
-  {
-    "id": "29892123",
-    "time": "20:30",
-    "startTime": "2026-11-29T23:30:00+00:00",
+    "id": "28041446",
+    "time": "20:00",
+    "startTime": "2026-12-02T23:00:00+00:00",
     "status": "upcoming",
     "homeTeam": {
       "name": "Boca Juniors",
       "logo": "https://cdn.sportmonks.com/images/soccer/teams/11/587.png"
     },
     "awayTeam": {
-      "name": "Gimnasia La Plata",
-      "logo": "https://cdn.sportmonks.com/images/soccer/teams/22/470.png"
+      "name": "Platense",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/8/9896.png?v=2025-09-22-1"
     },
     "league": {
-      "id": "11",
-      "name": "Liga Profesional de Fútbol",
-      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/28/636.png?v=19022026",
-      "href": "/torneos/636"
+      "id": "12",
+      "name": "Copa Argentina",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/2/642.png?v=12082025",
+      "href": "/torneos/642"
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "29665903",
+    "time": "21:00",
+    "startTime": "2026-12-03T00:00:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "New England",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/1/641.png"
+    },
+    "awayTeam": {
+      "name": "Philadelphia Union",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/19/275.png"
+    },
+    "league": {
+      "id": "16",
+      "name": "Major League Soccer",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/11/779.png",
+      "href": "/torneos/779"
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "29665905",
+    "time": "22:30",
+    "startTime": "2026-12-03T01:30:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "St. Louis City",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/3/267299.png"
+    },
+    "awayTeam": {
+      "name": "Los Angeles FC",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/23/147671.png"
+    },
+    "league": {
+      "id": "16",
+      "name": "Major League Soccer",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/11/779.png",
+      "href": "/torneos/779"
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "29745868",
+    "time": "15:00",
+    "startTime": "2026-12-02T18:00:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "Portugalete",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/17/5841.png"
+    },
+    "awayTeam": {
+      "name": "Deportivo A Coruña",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/13/429.png"
+    },
+    "league": {
+      "id": "10",
+      "name": "Copa Del Rey",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/26/570.png",
+      "href": "/torneos/570"
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "29745873",
+    "time": "16:00",
+    "startTime": "2026-12-02T19:00:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "Sabadell",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/22/758.png"
+    },
+    "awayTeam": {
+      "name": "Sporting Gijón",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/24/344.png"
+    },
+    "league": {
+      "id": "10",
+      "name": "Copa Del Rey",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/26/570.png",
+      "href": "/torneos/570"
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "29745874",
+    "time": "14:30",
+    "startTime": "2026-12-02T17:30:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "Ceuta",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/10/12330.png"
+    },
+    "awayTeam": {
+      "name": "Cádiz",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/11/6827.png"
+    },
+    "league": {
+      "id": "10",
+      "name": "Copa Del Rey",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/26/570.png",
+      "href": "/torneos/570"
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "29745875",
+    "time": "17:00",
+    "startTime": "2026-12-02T20:00:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "Sestao River",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/13/5901.png"
+    },
+    "awayTeam": {
+      "name": "Villarreal",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/3477.png"
+    },
+    "league": {
+      "id": "10",
+      "name": "Copa Del Rey",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/26/570.png",
+      "href": "/torneos/570"
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "29745878",
+    "time": "16:00",
+    "startTime": "2026-12-02T19:00:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "Mirandés",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/24/6968.png"
+    },
+    "awayTeam": {
+      "name": "Leganés",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/12/844.png"
+    },
+    "league": {
+      "id": "10",
+      "name": "Copa Del Rey",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/26/570.png",
+      "href": "/torneos/570"
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "29745879",
+    "time": "16:00",
+    "startTime": "2026-12-02T19:00:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "Eldense",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/0/1888.png"
+    },
+    "awayTeam": {
+      "name": "Tenerife",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/20/1012.png"
+    },
+    "league": {
+      "id": "10",
+      "name": "Copa Del Rey",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/26/570.png",
+      "href": "/torneos/570"
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "29745880",
+    "time": "17:00",
+    "startTime": "2026-12-02T20:00:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "Rayo Majadahonda",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/24/9976.png"
+    },
+    "awayTeam": {
+      "name": "Mallorca",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/5/645.png"
+    },
+    "league": {
+      "id": "10",
+      "name": "Copa Del Rey",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/26/570.png",
+      "href": "/torneos/570"
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "29745883",
+    "time": "16:00",
+    "startTime": "2026-12-02T19:00:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "Zamora",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/26/26394.png"
+    },
+    "awayTeam": {
+      "name": "Real Valladolid",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/9/361.png"
+    },
+    "league": {
+      "id": "10",
+      "name": "Copa Del Rey",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/26/570.png",
+      "href": "/torneos/570"
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "29745884",
+    "time": "16:00",
+    "startTime": "2026-12-02T19:00:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "Almería",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/10/618.png"
+    },
+    "awayTeam": {
+      "name": "Granada",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/7/103.png"
+    },
+    "league": {
+      "id": "10",
+      "name": "Copa Del Rey",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/26/570.png",
+      "href": "/torneos/570"
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "29745886",
+    "time": "17:00",
+    "startTime": "2026-12-02T20:00:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "Arosa",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/22/28086.png"
+    },
+    "awayTeam": {
+      "name": "Celta de Vigo",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/4/36.png"
+    },
+    "league": {
+      "id": "10",
+      "name": "Copa Del Rey",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/26/570.png",
+      "href": "/torneos/570"
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "29745887",
+    "time": "16:00",
+    "startTime": "2026-12-02T19:00:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "Cultural Leonesa",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/26/11354.png"
+    },
+    "awayTeam": {
+      "name": "Castellón",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/24/10008.png"
+    },
+    "league": {
+      "id": "10",
+      "name": "Copa Del Rey",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/26/570.png",
+      "href": "/torneos/570"
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "29745889",
+    "time": "15:00",
+    "startTime": "2026-12-02T18:00:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "Sant Andreu",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/2/6050.png"
+    },
+    "awayTeam": {
+      "name": "SD Eibar",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/28/60.png"
+    },
+    "league": {
+      "id": "10",
+      "name": "Copa Del Rey",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/26/570.png",
+      "href": "/torneos/570"
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "30192366",
+    "time": "20:00",
+    "startTime": "2026-12-02T23:00:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "Club Atletico Colón",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/26/3930.png"
+    },
+    "awayTeam": {
+      "name": "Tristán Suárez",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/19/14579.png"
+    },
+    "league": {
+      "id": "13",
+      "name": "Primera B Nacional",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/5/645.png?v=12082025",
+      "href": "/torneos/645"
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "30192367",
+    "time": "20:00",
+    "startTime": "2026-12-02T23:00:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "Deportivo Madryn",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/4/14244.png?v=2025-09-22-4"
+    },
+    "awayTeam": {
+      "name": "Atlanta",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/12/10060.png?v=2025-11-11-1"
+    },
+    "league": {
+      "id": "13",
+      "name": "Primera B Nacional",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/5/645.png?v=12082025",
+      "href": "/torneos/645"
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "30227723",
+    "time": "23:00",
+    "startTime": "2026-12-03T02:00:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "Toluca",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/7/967.png"
+    },
+    "awayTeam": {
+      "name": "Cruz Azul",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/2/2626.png"
+    },
+    "league": {
+      "id": "408",
+      "name": "Liga MX",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/7/743.png",
+      "href": "/torneos/743"
     },
     "goalscorers": [],
     "redCards": {
