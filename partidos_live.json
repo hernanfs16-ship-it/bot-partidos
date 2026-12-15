@@ -1,26 +1,178 @@
 [
   {
-    "id": "30881258",
-    "time": "4'",
-    "startTime": "2026-12-14T02:07:00+00:00",
-    "status": "live",
+    "id": "18389925",
+    "time": "17:00",
+    "startTime": "2026-12-15T20:00:00+00:00",
+    "status": "upcoming",
     "homeTeam": {
-      "name": "Guadalajara",
-      "logo": "https://cdn.sportmonks.com/images/soccer/teams/11/427.png"
+      "name": "Bologna",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/1/8513.png"
     },
     "awayTeam": {
-      "name": "Cruz Azul",
-      "logo": "https://cdn.sportmonks.com/images/soccer/teams/2/2626.png"
+      "name": "Palermo",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/0/1216.png"
     },
-    "score": {
+    "league": {
+      "id": "8",
+      "name": "Coppa Italia",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/6/390.png",
+      "href": "/torneos/390"
+    },
+    "goalscorers": [],
+    "redCards": {
       "home": 0,
       "away": 0
     },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "30227099",
+    "time": "17:00",
+    "startTime": "2026-12-15T20:00:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "Manchester City",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/9/9.png"
+    },
+    "awayTeam": {
+      "name": "Bradford City",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/9/137.png"
+    },
     "league": {
-      "id": "408",
-      "name": "Liga MX",
-      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/7/743.png",
-      "href": "/torneos/743"
+      "id": "406",
+      "name": "Carabao Cup",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/27/27.png",
+      "href": "/torneos/27"
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "30877449",
+    "time": "17:00",
+    "startTime": "2026-12-15T20:00:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "Real Zaragoza",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/0/3968.png"
+    },
+    "awayTeam": {
+      "name": "FC Barcelona",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/19/83.png"
+    },
+    "league": {
+      "id": "10",
+      "name": "Copa Del Rey",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/26/570.png",
+      "href": "/torneos/570"
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "30877450",
+    "time": "17:00",
+    "startTime": "2026-12-15T20:00:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "FC Cartagena",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/12/12652.png"
+    },
+    "awayTeam": {
+      "name": "Sevilla",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/4/676.png"
+    },
+    "league": {
+      "id": "10",
+      "name": "Copa Del Rey",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/26/570.png",
+      "href": "/torneos/570"
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "30877451",
+    "time": "17:00",
+    "startTime": "2026-12-15T20:00:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "Antequera",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/22/28182.png"
+    },
+    "awayTeam": {
+      "name": "Villarreal",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/3477.png"
+    },
+    "league": {
+      "id": "10",
+      "name": "Copa Del Rey",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/26/570.png",
+      "href": "/torneos/570"
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "30877452",
+    "time": "15:00",
+    "startTime": "2026-12-15T18:00:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "Zamora",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/26/26394.png"
+    },
+    "awayTeam": {
+      "name": "Real Betis",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/5/485.png"
+    },
+    "league": {
+      "id": "10",
+      "name": "Copa Del Rey",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/26/570.png",
+      "href": "/torneos/570"
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    },
+    "tvBroadcasters": null
+  },
+  {
+    "id": "30877453",
+    "time": "15:00",
+    "startTime": "2026-12-15T18:00:00+00:00",
+    "status": "upcoming",
+    "homeTeam": {
+      "name": "CE Europa",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/2/3234.png"
+    },
+    "awayTeam": {
+      "name": "Málaga",
+      "logo": "https://cdn.sportmonks.com/images/soccer/teams/30/126.png"
+    },
+    "league": {
+      "id": "10",
+      "name": "Copa Del Rey",
+      "icon": "https://cdn.sportmonks.com/images/soccer/leagues/26/570.png",
+      "href": "/torneos/570"
     },
     "goalscorers": [],
     "redCards": {
