@@ -1,112 +1,8 @@
 [
   {
-    "id": "17593525",
-    "time": "95'",
-    "startTime": "2026-12-20T14:00:00+00:00",
-    "status": "live",
-    "score": {
-      "home": 1,
-      "away": 0
-    },
-    "goalscorers": [
-      {
-        "name": "Rolando Mandragora",
-        "team": "home",
-        "minute": 31,
-        "isPenalty": true,
-        "isOwnGoal": false
-      }
-    ],
-    "redCards": {
-      "home": 0,
-      "away": 0
-    }
-  },
-  {
-    "id": "18065926",
-    "time": "95'",
-    "startTime": "2026-12-20T14:00:00+00:00",
-    "status": "live",
-    "score": {
-      "home": 2,
-      "away": 2
-    },
-    "goalscorers": [
-      {
-        "name": "Darío Osorio",
-        "team": "away",
-        "minute": 18,
-        "isPenalty": false,
-        "isOwnGoal": false
-      },
-      {
-        "name": "Darío Osorio",
-        "team": "away",
-        "minute": 48,
-        "isPenalty": false,
-        "isOwnGoal": false
-      },
-      {
-        "name": "Nordi Mukiele",
-        "team": "home",
-        "minute": 54,
-        "isPenalty": false,
-        "isOwnGoal": false
-      },
-      {
-        "name": "Kevin Danso",
-        "team": "home",
-        "minute": 95,
-        "isPenalty": false,
-        "isOwnGoal": false
-      }
-    ],
-    "redCards": {
-      "home": 0,
-      "away": 0
-    }
-  },
-  {
-    "id": "18065927",
-    "time": "91'",
-    "startTime": "2026-12-20T14:00:00+00:00",
-    "status": "live",
-    "score": {
-      "home": 2,
-      "away": 1
-    },
-    "goalscorers": [
-      {
-        "name": "Dan Ndoye",
-        "team": "home",
-        "minute": 42,
-        "isPenalty": false,
-        "isOwnGoal": false
-      },
-      {
-        "name": "Liam Delap",
-        "team": "home",
-        "minute": 60,
-        "isPenalty": false,
-        "isOwnGoal": false
-      },
-      {
-        "name": "Harrison Armstrong",
-        "team": "away",
-        "minute": 75,
-        "isPenalty": false,
-        "isOwnGoal": false
-      }
-    ],
-    "redCards": {
-      "home": 0,
-      "away": 0
-    }
-  },
-  {
-    "id": "18609991",
-    "time": "40'",
-    "startTime": "2026-12-20T15:15:00+00:00",
+    "id": "18065931",
+    "time": "1'",
+    "startTime": "2026-12-21T20:00:00+00:00",
     "status": "live",
     "score": {
       "home": 0,
@@ -119,45 +15,34 @@
     }
   },
   {
-    "id": "18910000",
-    "time": "65'",
-    "startTime": "2026-12-20T14:30:00+00:00",
-    "status": "live",
-    "score": {
-      "home": 1,
-      "away": 1
-    },
-    "goalscorers": [
-      {
-        "name": "Yuito Suzuki",
-        "team": "home",
-        "minute": 16,
-        "isPenalty": false,
-        "isOwnGoal": false
-      },
-      {
-        "name": "Maximilian Mittelstädt",
-        "team": "away",
-        "minute": 48,
-        "isPenalty": false,
-        "isOwnGoal": false
-      }
-    ],
+    "id": "18609992",
+    "time": "17:00",
+    "startTime": "2026-12-21T20:00:00+00:00",
+    "status": "upcoming",
+    "goalscorers": [],
     "redCards": {
       "home": 0,
       "away": 0
     }
   },
   {
-    "id": "30227354",
-    "time": "39'",
-    "startTime": "2026-12-20T15:15:00+00:00",
+    "id": "30227359",
+    "time": "29'",
+    "startTime": "2026-12-21T19:30:00+00:00",
     "status": "live",
     "score": {
-      "home": 0,
+      "home": 1,
       "away": 0
     },
-    "goalscorers": [],
+    "goalscorers": [
+      {
+        "name": "Álvaro Marín",
+        "team": "home",
+        "minute": 26,
+        "isPenalty": false,
+        "isOwnGoal": false
+      }
+    ],
     "redCards": {
       "home": 0,
       "away": 0
