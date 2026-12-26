@@ -1,34 +1,8 @@
 [
   {
-    "id": "18065931",
-    "time": "1'",
-    "startTime": "2026-12-21T20:00:00+00:00",
-    "status": "live",
-    "score": {
-      "home": 0,
-      "away": 0
-    },
-    "goalscorers": [],
-    "redCards": {
-      "home": 0,
-      "away": 0
-    }
-  },
-  {
-    "id": "18609992",
-    "time": "17:00",
-    "startTime": "2026-12-21T20:00:00+00:00",
-    "status": "upcoming",
-    "goalscorers": [],
-    "redCards": {
-      "home": 0,
-      "away": 0
-    }
-  },
-  {
-    "id": "30227359",
-    "time": "29'",
-    "startTime": "2026-12-21T19:30:00+00:00",
+    "id": "18065916",
+    "time": "87'",
+    "startTime": "2026-12-26T15:00:00+00:00",
     "status": "live",
     "score": {
       "home": 1,
@@ -36,9 +10,404 @@
     },
     "goalscorers": [
       {
-        "name": "Álvaro Marín",
+        "name": "James Maddison",
         "team": "home",
-        "minute": 26,
+        "minute": 12,
+        "isPenalty": false,
+        "isOwnGoal": false
+      }
+    ],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    }
+  },
+  {
+    "id": "18065919",
+    "time": "86'",
+    "startTime": "2026-12-26T15:00:00+00:00",
+    "status": "live",
+    "score": {
+      "home": 0,
+      "away": 0
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    }
+  },
+  {
+    "id": "18065921",
+    "time": "85'",
+    "startTime": "2026-12-26T15:00:00+00:00",
+    "status": "live",
+    "score": {
+      "home": 0,
+      "away": 3
+    },
+    "goalscorers": [
+      {
+        "name": "Jack Hinshelwood",
+        "team": "away",
+        "minute": 6,
+        "isPenalty": false,
+        "isOwnGoal": false
+      },
+      {
+        "name": "Jack Hinshelwood",
+        "team": "away",
+        "minute": 50,
+        "isPenalty": false,
+        "isOwnGoal": false
+      },
+      {
+        "name": "Charalampos Kostoulas",
+        "team": "away",
+        "minute": 57,
+        "isPenalty": false,
+        "isOwnGoal": false
+      }
+    ],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    }
+  },
+  {
+    "id": "18065922",
+    "time": "85'",
+    "startTime": "2026-12-26T15:00:00+00:00",
+    "status": "live",
+    "score": {
+      "home": 0,
+      "away": 2
+    },
+    "goalscorers": [
+      {
+        "name": "Nilson Angulo",
+        "team": "away",
+        "minute": 41,
+        "isPenalty": false,
+        "isOwnGoal": false
+      },
+      {
+        "name": "Noah Sadiki",
+        "team": "away",
+        "minute": 70,
+        "isPenalty": false,
+        "isOwnGoal": false
+      }
+    ],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    }
+  },
+  {
+    "id": "30226737",
+    "time": "87'",
+    "startTime": "2026-12-26T15:00:00+00:00",
+    "status": "live",
+    "score": {
+      "home": 2,
+      "away": 1
+    },
+    "goalscorers": [
+      {
+        "name": "Adam Armstrong",
+        "team": "home",
+        "minute": 23,
+        "isPenalty": false,
+        "isOwnGoal": false
+      },
+      {
+        "name": "Ross Stewart",
+        "team": "away",
+        "minute": 72,
+        "isPenalty": false,
+        "isOwnGoal": false
+      },
+      {
+        "name": "Mateus Mané",
+        "team": "home",
+        "minute": 78,
+        "isPenalty": false,
+        "isOwnGoal": false
+      }
+    ],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    }
+  },
+  {
+    "id": "30226738",
+    "time": "82'",
+    "startTime": "2026-12-26T15:00:00+00:00",
+    "status": "live",
+    "score": {
+      "home": 1,
+      "away": 1
+    },
+    "goalscorers": [
+      {
+        "name": "Taty Castellanos",
+        "team": "home",
+        "minute": 22,
+        "isPenalty": false,
+        "isOwnGoal": false
+      },
+      {
+        "name": "Anthony Musaba",
+        "team": "away",
+        "minute": 36,
+        "isPenalty": false,
+        "isOwnGoal": false
+      }
+    ],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    }
+  },
+  {
+    "id": "30226739",
+    "time": "85'",
+    "startTime": "2026-12-26T15:00:00+00:00",
+    "status": "live",
+    "score": {
+      "home": 1,
+      "away": 2
+    },
+    "goalscorers": [
+      {
+        "name": "Nathan Broadhead",
+        "team": "away",
+        "minute": 36,
+        "isPenalty": false,
+        "isOwnGoal": false
+      },
+      {
+        "name": "Jacques Ekomié",
+        "team": "away",
+        "minute": 42,
+        "isPenalty": false,
+        "isOwnGoal": false
+      },
+      {
+        "name": "Million Manhoef",
+        "team": "home",
+        "minute": 59,
+        "isPenalty": false,
+        "isOwnGoal": false
+      }
+    ],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    }
+  },
+  {
+    "id": "30226741",
+    "time": "88'",
+    "startTime": "2026-12-26T15:00:00+00:00",
+    "status": "live",
+    "score": {
+      "home": 1,
+      "away": 0
+    },
+    "goalscorers": [
+      {
+        "name": "Isak Alemayehu",
+        "team": "home",
+        "minute": 86,
+        "isPenalty": false,
+        "isOwnGoal": false
+      }
+    ],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    }
+  },
+  {
+    "id": "30226742",
+    "time": "84'",
+    "startTime": "2026-12-26T15:00:00+00:00",
+    "status": "live",
+    "score": {
+      "home": 0,
+      "away": 1
+    },
+    "goalscorers": [
+      {
+        "name": "Oscar Fraulo",
+        "team": "away",
+        "minute": 73,
+        "isPenalty": false,
+        "isOwnGoal": false
+      }
+    ],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    }
+  },
+  {
+    "id": "30226743",
+    "time": "85'",
+    "startTime": "2026-12-26T15:00:00+00:00",
+    "status": "live",
+    "score": {
+      "home": 4,
+      "away": 2
+    },
+    "goalscorers": [
+      {
+        "name": "Odin Bailey",
+        "team": "home",
+        "minute": 8,
+        "isPenalty": false,
+        "isOwnGoal": false
+      },
+      {
+        "name": "Zak Swanson",
+        "team": "home",
+        "minute": 11,
+        "isPenalty": false,
+        "isOwnGoal": false
+      },
+      {
+        "name": "Tyrese Shade",
+        "team": "home",
+        "minute": 44,
+        "isPenalty": false,
+        "isOwnGoal": false
+      },
+      {
+        "name": "Iker Bravo",
+        "team": "away",
+        "minute": 46,
+        "isPenalty": false,
+        "isOwnGoal": false
+      },
+      {
+        "name": "Myron Boadu",
+        "team": "away",
+        "minute": 48,
+        "isPenalty": false,
+        "isOwnGoal": false
+      },
+      {
+        "name": "Abu Kamara",
+        "team": "home",
+        "minute": 78,
+        "isPenalty": false,
+        "isOwnGoal": false
+      }
+    ],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    }
+  },
+  {
+    "id": "30226744",
+    "time": "87'",
+    "startTime": "2026-12-26T15:00:00+00:00",
+    "status": "live",
+    "score": {
+      "home": 0,
+      "away": 0
+    },
+    "goalscorers": [],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    }
+  },
+  {
+    "id": "30226745",
+    "time": "83'",
+    "startTime": "2026-12-26T15:00:00+00:00",
+    "status": "live",
+    "score": {
+      "home": 2,
+      "away": 1
+    },
+    "goalscorers": [
+      {
+        "name": "Matty Godden",
+        "team": "home",
+        "minute": 24,
+        "isPenalty": false,
+        "isOwnGoal": false
+      },
+      {
+        "name": "Finn Azaz",
+        "team": "away",
+        "minute": 47,
+        "isPenalty": false,
+        "isOwnGoal": false
+      },
+      {
+        "name": "Matty Godden",
+        "team": "home",
+        "minute": 64,
+        "isPenalty": false,
+        "isOwnGoal": false
+      }
+    ],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    }
+  },
+  {
+    "id": "30226746",
+    "time": "86'",
+    "startTime": "2026-12-26T15:00:00+00:00",
+    "status": "live",
+    "score": {
+      "home": 0,
+      "away": 1
+    },
+    "goalscorers": [
+      {
+        "name": "Mathis Servais",
+        "team": "away",
+        "minute": 18,
+        "isPenalty": false,
+        "isOwnGoal": false
+      }
+    ],
+    "redCards": {
+      "home": 0,
+      "away": 0
+    }
+  },
+  {
+    "id": "30226748",
+    "time": "85'",
+    "startTime": "2026-12-26T15:00:00+00:00",
+    "status": "live",
+    "score": {
+      "home": 0,
+      "away": 2
+    },
+    "goalscorers": [
+      {
+        "name": "Carlos Vicente",
+        "team": "away",
+        "minute": 39,
+        "isPenalty": false,
+        "isOwnGoal": false
+      },
+      {
+        "name": "Demarai Gray",
+        "team": "away",
+        "minute": 84,
         "isPenalty": false,
         "isOwnGoal": false
       }
